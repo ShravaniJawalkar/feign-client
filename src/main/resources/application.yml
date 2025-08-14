@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: feign-client
+  cloud:
+    openfeign:
+      post:
+        service:
+          url: https://jsonplaceholder.typicode.com
